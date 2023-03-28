@@ -14,4 +14,14 @@ Datos tomados de [Urbansa](https://blog.urbansa.co/como-saber-si-un-apartamento-
 * **x1 Habitación:** Cuenta con un tamaño de $31.9m^2$
 * **x2 Habitaciones:** Cuenta con un tamaño de $38.9m^2$
 * **x3 Habitaciones:** Cuenta con un tamaño de $45.9m^2$
- 
+
+![image](https://user-images.githubusercontent.com/90933717/228138106-8c2ea6e9-9b34-44df-8cdd-81b1c866e5bc.png)
+
+
+![image](https://user-images.githubusercontent.com/90933717/228138625-8a90b219-53b5-4dbb-85fd-0f1c063c4b99.png)
+
+
+
+
+
+[Edificio](https://www.geogebra.org/3d/hnegcecq)
