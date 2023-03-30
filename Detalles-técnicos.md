@@ -24,4 +24,9 @@ Datos tomados de [Urbansa](https://blog.urbansa.co/como-saber-si-un-apartamento-
 
 
 
-[Edificio](https://www.geogebra.org/3d/hnegcecq)
+[Grafo en GeoGebra 3D](https://www.geogebra.org/3d/hnegcecq)
+
+---
+![EdificioSencillo](https://user-images.githubusercontent.com/90933717/228736834-5bd4dbce-4626-41b1-a5cf-c2527cba2903.png)
+![EdificioMediano](https://user-images.githubusercontent.com/90933717/228736852-bcf49661-b7de-4d5a-b0e7-1ee613f14e4f.png)
+![ApartamentoGrande](https://user-images.githubusercontent.com/90933717/228736863-a01389b2-ad6a-42e4-9296-83abfa34d01a.png)
