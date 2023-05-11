@@ -25,7 +25,7 @@ las medidas son:
 * Ap=37.42 
 * L=44
 
-![prisma](https://udistritaleduco-my.sharepoint.com/:i:/g/personal/lcpreciadob_udistrital_edu_co/EQPyOejN5W9KsU_zMA7LI-IBHpRyQZJCZR4vBdYjBUAaoQ?e=CNDfIZ)
+![prisma](https://github.com/d3vjh/HabitabilityBuilding/assets/92498586/0c39ac38-2040-4bd5-bf70-a9fc86269728)
 
 ## fórmula del índice de vestimenta (Icl)
 Se utiliza para hallar cuantos vatios produce una persona dependiendo de la ropa que use
