@@ -25,6 +25,8 @@ las medidas son:
 * Ap=37.42 
 * L=44
 
+![prisma](https://ejemplo.com/imagen.jpg)
+
 ## fórmula del índice de vestimenta (Icl)
 Se utiliza para hallar cuantos vatios produce una persona dependiendo de la ropa que use
 
@@ -38,6 +40,8 @@ Lo convierto en vatios:
 * T es la temperatura de la piel en grados Celsius (aproximadamente 33°C en reposo). 
 * Ta es la temperatura ambiente en grados Celsius. 
 * Icl es el índice de vestimenta obtenido anteriormente. 
+
+![TablaRopa](https://ejemplo.com/imagen.jpg)
 
 ## ganancias de calor debidas a la radiación solar
 Se calcula en vatios de cuanto calor se transmite en promedio en bogota para un edificio con las dimenciones antes calculadas
@@ -56,6 +60,8 @@ Suponemos que a cada apartamento le llega la misma cantidad de radiación a sus 
 11928.4 m² /35=340.811 m² 
 
 Qs = (340.811 m² * 4033.3 Wh/m² * 0.3) / 24 h = 17182.413 W
+
+![Radiacion](https://ejemplo.com/imagen.jpg)
 
 ## ley de Fourier del calor
 Transferencia de calor entre paredes y pisos
@@ -79,5 +85,7 @@ Se debe tener en cuenta las siguinetes superficies de contacto entre los diferen
 
 ## Zona termal confortable 
 La Temperaturas (ambiente) entre los 18.9 ºC y 26.1 ºC, con una humedad relativa de 20% a 80% es considerada comoda para habitar un lugar
+
+![ZonaConfortable](https://ejemplo.com/imagen.jpg)
 
  
