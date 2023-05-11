@@ -1,4 +1,4 @@
-## ecuación de transferencia de calor:
+## Ecuación de transferencia de calor:
 Se utiliza para saber cuanto calor se transfiere del exterior del ambiente al interior en un cuarto cerrado 
 
 **T_int = T_ext + Q_total / (A * U)** 
@@ -14,6 +14,8 @@ Se utiliza para saber cuanto calor se transfiere del exterior del ambiente al in
 Se utiliza para hallar el area de todo el edificio
 
 **As= 5a(h + (5/4)ap)**
+
+**Donde:**
 * a es la medida de un lado de la base pentagonal del prisma. 
 * l es la medida de la altura del prisma (es decir, la distancia entre las bases pentagonales). 
 * p es la medida del perímetro de la base pentagonal. 
@@ -26,11 +28,13 @@ las medidas son:
 ## fórmula del índice de vestimenta (Icl)
 Se utiliza para hallar cuantos vatios produce una persona dependiendo de la ropa que use
 
-**Icl = 0.155 × Clo^0.425 × (1.0 / (1.0 + 0.09115 × sqrt(m))) **
+**Icl = 0.155 × Clo^0.425 × (1.0 / (1.0 + 0.09115 × sqrt(m)))**
+
 Lo convierto en vatios:
  
-**Q = (T - Ta) / Icl **
-Donde: 
+**Q = (T - Ta) / Icl**
+
+**Donde:**
 * T es la temperatura de la piel en grados Celsius (aproximadamente 33°C en reposo). 
 * Ta es la temperatura ambiente en grados Celsius. 
 * Icl es el índice de vestimenta obtenido anteriormente. 
@@ -38,33 +42,40 @@ Donde:
 ## ganancias de calor debidas a la radiación solar
 Se calcula en vatios de cuanto calor se transmite en promedio en bogota para un edificio con las dimenciones antes calculadas
 
-**Qs = A * Rs * η **
-Donde:  
+**Qs = A * Rs * η**
+
+**Donde:**  
 * A es el área de la superficie que recibe la radiación solar en metros cuadrados. 
 * Rs es la radiación solar incidente en watts por metro cuadrado. 
 * η es la eficiencia de absorción de la superficie. (30% en promedio) 
 
 Suponemos que a cada apartamento le llega la misma cantidad de radiación a sus paredes
+
 5 apartamentos por piso* 7 niveles= 35 apartamentos totales 
+
 11928.4 m² /35=340.811 m² 
+
 Qs = (340.811 m² * 4033.3 Wh/m² * 0.3) / 24 h = 17182.413 W
 
 ## ley de Fourier del calor
 Transferencia de calor entre paredes y pisos
 
-**Q = (kAΔT)/d** 
-Donde: 
+**Q = (k*A*ΔT)/d** 
+
+**Donde:**
 * Q es la cantidad de calor que se transfiere 
 * K es el coeficiente de conductividad térmica del hormigón 1.7 W/(m·K)
 * A es la superficie de contacto entre las paredes y pisos
 * ΔT es la diferencia de temperatura entre las dos paredes en C° (TemperaturaApartamento1 – TemperaturaApartamento2) 
 * D es el espesor de las dos paredes (se tomo 0.1m en base a lo minimo que deben tener las construcciones en ese matrial en colombia)
+
 Se debe tener en cuenta las siguinetes superficies de contacto entre los diferentes apartamentos
-17m*3m=51m pared apartamento pequeño
-11.5m*3m=34.5m pared apartamento mediano 
-17m*21m= 357m piso apartamento pequeño 
-17m*23m=391m piso apartamento mediano
-21m*23m= 483m piso apartamento grande
+
+* 17m*3m=51m pared apartamento pequeño
+* 11.5m*3m=34.5m pared apartamento mediano 
+* 17m*21m= 357m piso apartamento pequeño 
+* 17m*23m=391m piso apartamento mediano
+* 21m*23m= 483m piso apartamento grande
 
 ## Zona termal confortable 
 La Temperaturas (ambiente) entre los 18.9 ºC y 26.1 ºC, con una humedad relativa de 20% a 80% es considerada comoda para habitar un lugar
