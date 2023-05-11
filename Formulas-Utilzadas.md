@@ -1,6 +1,6 @@
 ## ecuación de transferencia de calor:
 Se utiliza para saber cuanto calor se transfiere del exterior del ambiente al interior en un cuarto cerrado 
-### T_int = T_ext + Q_total / (A * U) 
+T_int = T_ext + Q_total / (A * U) 
 **Donde: **
 * T_int es la temperatura interna del apartamento en grados Celsius. 
 * T_ext es la temperatura ambiente externa en grados Celsius. 
@@ -10,7 +10,7 @@ Se utiliza para saber cuanto calor se transfiere del exterior del ambiente al in
 
 ## Area Superficial del Prisma pentagonal
 Se utiliza para hallar el area de todo el edificio
-### As= 5a(h + (5/4)ap)
+As= 5a(h + (5/4)ap)
 * a es la medida de un lado de la base pentagonal del prisma. 
 * l es la medida de la altura del prisma (es decir, la distancia entre las bases pentagonales). 
 * p es la medida del perímetro de la base pentagonal. 
@@ -22,9 +22,9 @@ las medidas son:
 
 ## fórmula del índice de vestimenta (Icl)
 Se utiliza para hallar cuantos vatios produce una persona dependiendo de la ropa que use
-### Icl = 0.155 × Clo^0.425 × (1.0 / (1.0 + 0.09115 × sqrt(m))) 
+Icl = 0.155 × Clo^0.425 × (1.0 / (1.0 + 0.09115 × sqrt(m))) 
 Lo convierto en vatios: 
-### Q = (T - Ta) / Icl 
+Q = (T - Ta) / Icl 
 Donde: 
 * T es la temperatura de la piel en grados Celsius (aproximadamente 33°C en reposo). 
 * Ta es la temperatura ambiente en grados Celsius. 
@@ -32,7 +32,7 @@ Donde:
 
 ## ganancias de calor debidas a la radiación solar
 Se calcula en vatios de cuanto calor se transmite en promedio en bogota para un edificio con las dimenciones antes calculadas
-### Qs = A * Rs * η 
+Qs = A * Rs * η 
 Donde:  
 * A es el área de la superficie que recibe la radiación solar en metros cuadrados. 
 * Rs es la radiación solar incidente en watts por metro cuadrado. 
