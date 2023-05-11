@@ -41,7 +41,7 @@ Lo convierto en vatios:
 * Ta es la temperatura ambiente en grados Celsius. 
 * Icl es el índice de vestimenta obtenido anteriormente. 
 
-![TablaRopa](https://udistritaleduco-my.sharepoint.com/:i:/g/personal/lcpreciadob_udistrital_edu_co/EfpE24dz31hEtJLZje3wxUAB8ZOHmH6-1gHUF4osrEszyw?e=4YJoL2)
+![tabla](https://github.com/d3vjh/HabitabilityBuilding/assets/92498586/0a5b1186-dcf9-4131-8fa1-048fcb1a6dfb)
 
 ## ganancias de calor debidas a la radiación solar
 Se calcula en vatios de cuanto calor se transmite en promedio en bogota para un edificio con las dimenciones antes calculadas
@@ -61,7 +61,8 @@ Suponemos que a cada apartamento le llega la misma cantidad de radiación a sus 
 
 Qs = (340.811 m² * 4033.3 Wh/m² * 0.3) / 24 h = 17182.413 W
 
-![Radiacion](https://udistritaleduco-my.sharepoint.com/:i:/g/personal/lcpreciadob_udistrital_edu_co/Eb-Gv0mj2NFEsNiaPNO2Az8BHK3OT8TetiNKFrrL6m-VOA?e=ouAfLT)
+![radiacion](https://github.com/d3vjh/HabitabilityBuilding/assets/92498586/127c6f99-9722-45d5-926a-9ba89e50c63f)
+
 
 ## ley de Fourier del calor
 Transferencia de calor entre paredes y pisos
@@ -86,6 +87,7 @@ Se debe tener en cuenta las siguinetes superficies de contacto entre los diferen
 ## Zona termal confortable 
 La Temperaturas (ambiente) entre los 18.9 ºC y 26.1 ºC, con una humedad relativa de 20% a 80% es considerada comoda para habitar un lugar
 
-![ZonaConfortable](https://udistritaleduco-my.sharepoint.com/:i:/g/personal/lcpreciadob_udistrital_edu_co/EVpeZXSE-R5NrkjqTlXJoJoBzsEAlCsq_c-r6-TOlW60FQ?e=ooufJl)
+![confort](https://github.com/d3vjh/HabitabilityBuilding/assets/92498586/dd342467-608e-42b4-a8e7-08e8c68d8325)
+
 
  
