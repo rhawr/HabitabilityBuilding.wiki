@@ -25,7 +25,7 @@ las medidas son:
 * Ap=37.42 
 * L=44
 
-![prisma](https://ejemplo.com/imagen.jpg)
+![prisma](https://udistritaleduco-my.sharepoint.com/:i:/g/personal/lcpreciadob_udistrital_edu_co/EQPyOejN5W9KsU_zMA7LI-IBHpRyQZJCZR4vBdYjBUAaoQ?e=CNDfIZ)
 
 ## fórmula del índice de vestimenta (Icl)
 Se utiliza para hallar cuantos vatios produce una persona dependiendo de la ropa que use
@@ -41,7 +41,7 @@ Lo convierto en vatios:
 * Ta es la temperatura ambiente en grados Celsius. 
 * Icl es el índice de vestimenta obtenido anteriormente. 
 
-![TablaRopa](https://ejemplo.com/imagen.jpg)
+![TablaRopa](https://udistritaleduco-my.sharepoint.com/:i:/g/personal/lcpreciadob_udistrital_edu_co/EfpE24dz31hEtJLZje3wxUAB8ZOHmH6-1gHUF4osrEszyw?e=4YJoL2)
 
 ## ganancias de calor debidas a la radiación solar
 Se calcula en vatios de cuanto calor se transmite en promedio en bogota para un edificio con las dimenciones antes calculadas
@@ -61,7 +61,7 @@ Suponemos que a cada apartamento le llega la misma cantidad de radiación a sus 
 
 Qs = (340.811 m² * 4033.3 Wh/m² * 0.3) / 24 h = 17182.413 W
 
-![Radiacion](https://ejemplo.com/imagen.jpg)
+![Radiacion](https://udistritaleduco-my.sharepoint.com/:i:/g/personal/lcpreciadob_udistrital_edu_co/Eb-Gv0mj2NFEsNiaPNO2Az8BHK3OT8TetiNKFrrL6m-VOA?e=ouAfLT)
 
 ## ley de Fourier del calor
 Transferencia de calor entre paredes y pisos
@@ -86,6 +86,6 @@ Se debe tener en cuenta las siguinetes superficies de contacto entre los diferen
 ## Zona termal confortable 
 La Temperaturas (ambiente) entre los 18.9 ºC y 26.1 ºC, con una humedad relativa de 20% a 80% es considerada comoda para habitar un lugar
 
-![ZonaConfortable](https://ejemplo.com/imagen.jpg)
+![ZonaConfortable](https://udistritaleduco-my.sharepoint.com/:i:/g/personal/lcpreciadob_udistrital_edu_co/EVpeZXSE-R5NrkjqTlXJoJoBzsEAlCsq_c-r6-TOlW60FQ?e=ooufJl)
 
  
