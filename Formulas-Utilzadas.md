@@ -84,6 +84,10 @@ Se debe tener en cuenta las siguinetes superficies de contacto entre los diferen
 * 17m*23m=391m piso apartamento mediano
 * 21m*23m= 483m piso apartamento grande
 
+![1](https://github.com/d3vjh/HabitabilityBuilding/assets/92498586/5918c507-eb96-460c-963d-f0cf75e465f9)
+
+![2](https://github.com/d3vjh/HabitabilityBuilding/assets/92498586/482186d3-14ce-4ddf-a555-6014ab2644be)
+
 ## Zona termal confortable 
 La Temperaturas (ambiente) entre los 18.9 ºC y 26.1 ºC, con una humedad relativa de 20% a 80% es considerada comoda para habitar un lugar
 
